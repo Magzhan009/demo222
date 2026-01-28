@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    .google {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: gray;
+    }
+    .right {
+      display: flex;
+      gap: 10px;
+      color: gray;
+    }
+    .boxes {
+      margin-top: 10px;
+    }
+    .box1 {
+      border-bottom-style: solid;
+      border-top-style: solid;
+      width: 300px;
+      height: 200px;
+    }
+    .box2 {
+      border-bottom-style: solid;
+      border-top-style: solid;
+      width: 300px;
+      height: 200px;
+    }
+    .box3 {
+      border-bottom-style: solid;
+      border-top-style: solid;
+      width: 300px;
+      height: 200px;
+    }
+    .flex {
+      display: flex;
+      gap: 100px;
+      justify-content: center;
+    }
+    @media screen and (max-width: 600px) {
+      .flex {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .inputs {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        height: 70px;
+      }
+    }
+  </style>
+  <body>
+    <div class="container">
+      <div class="google">
+        <h1>Google Fonts</h1>
+        <div class="right">
+          <span>Catalog</span>
+          <span>Featured</span>
+          <span>Articles</span>
+          <span>About</span>
+        </div>
+      </div>
+      <hr style="height: 2px; color: black; background-color: black" />
+      <div
+        class="inputs"
+        style="
+          padding-left: 40px;
+          gap: 200px;
+          display: flex;
+          background-color: white;
+          height: 30px;
+          border-radius: 100px;
+          align-items: center;
+          border-style: ridge;
+        "
+      >
+        <p style="border-right-style: solid; width: 200px">Fonts</p>
+        <div class="inputt" style="border-right-style: solid; width: 800px">
+          <input
+            id="textInput"
+            style="border: none"
+            type="text"
+            placeholder="type something"
+          />
+        </div>
+        <p style="border-right-style: solid; width: 200px">32px</p>
+        <div class="buttons" style="display: flex; gap: 5px">
+          <button
+            class="button1"
+            style="border-radius: 50%; background-color: black"
+          >
+            .
+          </button>
+          <button
+            class="button2"
+            style="border-radius: 50%; background-color: white; color: white"
+          >
+            .
+          </button>
+        </div>
+        <p>rearrenge</p>
+        <p>reload</p>
+      </div>
+      <div class="flex">
+        <div class="boxes">
+          <div class="box1">
+            <h1 style="font-family: Arial, Helvetica, sans-serif">Roboto</h1>
+            <p style="color: gray">SMC</p>
+            <span
+              style="font-family: Arial, Helvetica, sans-serif"
+              class="preview-text"
+              >type something</span
+            >
+          </div>
+          <div class="box2">
+            <h1
+              style="
+                font-family: Georgia, &quot;Times New Roman&quot;, Times, serif;
+              "
+            >
+              Gayathri
+            </h1>
+            <p style="color: gray">SMC</p>
+            <span
+              style="
+                font-family: Georgia, &quot;Times New Roman&quot;, Times, serif;
+              "
+              class="preview-text"
+              >type something</span
+            >
+          </div>
+          <div class="box3">
+            <h1
+              style="
+                font-family:
+                  &quot;Franklin Gothic Medium&quot;, &quot;Arial Narrow&quot;,
+                  Arial, sans-serif;
+              "
+            >
+              Chilanka
+            </h1>
+            <p style="color: gray">SMC</p>
+            <span
+              style="
+                font-family:
+                  &quot;Franklin Gothic Medium&quot;, &quot;Arial Narrow&quot;,
+                  Arial, sans-serif;
+              "
+              class="preview-text"
+              >type something</span
+            >
+          </div>
+        </div>
+        <div class="boxes">
+          <div class="box1">
+            <h1
+              style="
+                font-family:
+                  &quot;Trebuchet MS&quot;, &quot;Lucida Sans Unicode&quot;,
+                  &quot;Lucida Grande&quot;, &quot;Lucida Sans&quot;, Arial,
+                  sans-serif;
+              "
+            >
+              Lato
+            </h1>
+            <p style="color: gray">SMC</p>
+            <span
+              style="
+                font-family:
+                  &quot;Trebuchet MS&quot;, &quot;Lucida Sans Unicode&quot;,
+                  &quot;Lucida Grande&quot;, &quot;Lucida Sans&quot;, Arial,
+                  sans-serif;
+              "
+              class="preview-text"
+              >type something</span
+            >
+          </div>
+          <div class="box2">
+            <h1
+              style="
+                font-family:
+                  Impact, Haettenschweiler, &quot;Arial Narrow Bold&quot;,
+                  sans-serif;
+              "
+            >
+              Manjari
+            </h1>
+            <p style="color: gray">SMC</p>
+            <span class="preview-text">type something</span>
+          </div>
+          <div class="box3">
+            <h1 style="font-family: monospace">Montserat</h1>
+            <p style="color: gray">SMC</p>
+            <span
+              style="
+                font-family:
+                  Impact, Haettenschweiler, &quot;Arial Narrow Bold&quot;,
+                  sans-serif;
+              "
+              class="preview-text"
+              >type something</span
+            >
+          </div>
+        </div>
+        <div class="boxes">
+          <div class="box1">
+            <h1 style="font-family: fantasy">Open sans</h1>
+            <p style="color: gray">SMC</p>
+            <span tyle="font-family: fantasy" class="preview-text"
+              >type something</span
+            >
+          </div>
+          <div class="box2">
+            <h1
+              style="
+                font-family:
+                  Impact, Haettenschweiler, &quot;Arial Narrow Bold&quot;,
+                  sans-serif;
+              "
+            >
+              Christian
+            </h1>
+            <p style="color: gray">SMC</p>
+            <span
+              style="
+                font-family:
+                  Impact, Haettenschweiler, &quot;Arial Narrow Bold&quot;,
+                  sans-serif;
+              "
+              class="preview-text"
+              >type something</span
+            >
+          </div>
+          <div class="box3">
+            <h1>Opennn</h1>
+            <p style="color: gray">SMC</p>
+            <span class="preview-text">type something</span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="footer"
+        style="
+          background-color: gray;
+          display: flex;
+          justify-content: center;
+          margin-top: 10px;
+        "
+      >
+        <h3>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente,
+          quas.
+        </h3>
+      </div>
+    </div>
+    <script>
+      const input = document.getElementById("textInput");
+      const previews = document.querySelectorAll(".preview-text");
+
+      input.addEventListener("input", () => {
+        previews.forEach((item) => {
+          item.textContent = input.value || "type something";
+        });
+      });
+
+      const blackBtn = document.querySelector(".button1");
+      const whiteBtn = document.querySelector(".button2");
+
+      blackBtn.addEventListener("click", () => {
+        document.body.style.backgroundColor = "black";
+        document.body.style.color = "white";
+      });
+      whiteBtn.addEventListener("click", () => {
+        document.body.style.backgroundColor = "white";
+        document.body.style.color = "black";
+      });
+    </script>
+  </body>
+</html>
